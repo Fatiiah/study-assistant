@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyMate AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>StudyMate AI</h1>
+        <p>Your personal AI-powered learning assistant</p>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <h2>Learn smarter with AI</h2>
+            <p>
+                Generate quizzes, create flashcards, summarise notes
+                and plan your learning journey.
+            </p>
+        </section>
+
+        <section class="workspace">
+
+            <label for="feature">Choose a feature</label>
+
+            <select id="feature">
+                <option value="quiz">Quiz Generator</option>
+                <option value="flashcards">Flashcard Generator</option>
+                <option value="summary">Topic Summarizer</option>
+                <option value="study-roadmap">Study Roadmap</option>
+                <option value="career-roadmap">Career Roadmap</option>
+                <option value="resume">Resume Reviewer</option>
+            </select>
+
+            <form id="ai-form">
+
+                <div id="form-fields"></div>
+
+                <button type="submit" id="submit-btn">
+                    Generate
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="result-section">
+            <h2>AI Generated Result</h2>
+
+            <div id="result">
+                Your generated content will appear here.
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>StudyMate AI &copy; 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

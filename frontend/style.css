@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background: #302b63;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.intro h2 {
+    color: #302b63;
+    margin-bottom: 10px;
+}
+
+.workspace,
+.result-section {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+button {
+    background: #302b63;
+    color: white;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+
+button:hover {
+    background: #49418c;
+}
+
+button:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+.result-section h2 {
+    color: #302b63;
+    margin-bottom: 15px;
+}
+
+#result {
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+    background: #f8f8fc;
+    padding: 18px;
+    border-radius: 6px;
+    min-height: 100px;
+}
+
+#result strong {
+    font-weight: 700;
+}
+
+#result h1,
+#result h2,
+#result h3 {
+    margin-top: 24px;
+    margin-bottom: 12px;
+}
+
+#result ul {
+    margin-top: 10px;
+    margin-bottom: 16px;
+}
+
+#result li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+#result p {
+    margin-bottom: 12px;
+}
+
+#result pre {
+    overflow-x: auto;
+    padding: 12px;
+    border-radius: 8px;
+    background: #f3f4f6;
+}
+
+#result code {
+    font-family: monospace;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 94%;
+    }
+
+    .workspace,
+    .result-section {
+        padding: 18px;
+    }
+}
